@@ -6,15 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex">
     <title>Page Not Found - IEMECON 2027</title>
-    <link rel="stylesheet" href="/assets/css/style.css?v=14">
+    <link rel="stylesheet" href="/assets/css/style.css?v=15">
     <!-- Google Fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- Anime.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha512-z4OUqw38qNLpn1libAN9BsoDx6nbNFio5lA6CuTp9NlK83b89hgyCVq+N5FdBJptINztxn1Z3SaKSKUS5UP60Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <style>
         .notfound-section { min-height: 80vh; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%); position: relative; overflow: hidden; padding: 140px 20px 100px; }
         .notfound-content { text-align: center; z-index: 2; max-width: 760px; }
@@ -92,15 +92,34 @@
                     <li><a href="/assets/program/program_schedule.html">Program Schedule</a></li>
                     <li><a href="/assets/program/keynotes.html">Keynotes</a></li>
                     <li><a href="/assets/program/special_sessions.html">Special Sessions</a></li>
+                    <li><a href="/assets/program/pre_conference_workshops.html">Pre-conference Workshops</a></li>
+                    <li><a href="/assets/program/ieee_chapter_chair_meeting.html">IEEE Chapter Chair Meeting</a></li>
+                    <li><a href="/assets/program/wie_events.html">Women in Engineering Events</a></li>
+                    <li><a href="/assets/program/mentor_mentee_initiative.html">Mentor-Mentee Initiative</a></li>
                 </ul>
             </li>
-            <li><a href="/assets/registration_fees.html">Registration</a></li>
+            <li class="dropdown">
+                <a href="#">Registration <i class="fas fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="/assets/registration_fees.html">Registration Fees</a></li>
+                    <li><a href="/assets/sponsorship_exhibition.html">Sponsorship &amp; Exhibition</a></li>
+                </ul>
+            </li>
             <li class="dropdown">
                 <a href="#">Venue <i class="fas fa-chevron-down"></i></a>
                 <ul class="dropdown-content">
                     <li><a href="/assets/venue/explore_pink_city.html">Explore Pink City</a></li>
                     <li><a href="/assets/venue/accomodation.html">Accommodation</a></li>
                     <li><a href="/assets/venue/reach_to_venue.html">Reach to Venue</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Students <i class="fas fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="/assets/students/student_initiative.html">B.Tech, M.Tech &amp; PhD Student Initiative</a></li>
+                    <li><a href="/assets/students/startup_career_development.html">Startup &amp; Career Development Initiative</a></li>
+                    <li><a href="/assets/students/student_design_concert.html">Student Design Concert</a></li>
+                    <li><a href="/assets/students/wie.html">Women in Engineering</a></li>
                 </ul>
             </li>
             <li><a href="/assets/contact.html">Contact</a></li>
@@ -179,10 +198,20 @@
                     <li><a href="/assets/program/program_schedule.html">Program Schedule</a></li>
                     <li><a href="/assets/program/keynotes.html">Keynotes</a></li>
                     <li><a href="/assets/program/special_sessions.html">Special Sessions</a></li>
+                    <li><a href="/assets/program/pre_conference_workshops.html">Pre-conference Workshops</a></li>
+                    <li><a href="/assets/program/ieee_chapter_chair_meeting.html">IEEE Chapter Chair Meeting</a></li>
+                    <li><a href="/assets/program/wie_events.html">Women in Engineering Events</a></li>
+                    <li><a href="/assets/program/mentor_mentee_initiative.html">Mentor-Mentee Initiative</a></li>
                 </ul>
             </li>
 
-            <li><a href="/assets/registration_fees.html">Registration</a></li>
+            <li class="mobile-dropdown">
+                <div class="mobile-dropdown-title">Registration <i class="fas fa-chevron-down"></i></div>
+                <ul class="mobile-dropdown-content">
+                    <li><a href="/assets/registration_fees.html">Registration Fees</a></li>
+                    <li><a href="/assets/sponsorship_exhibition.html">Sponsorship &amp; Exhibition</a></li>
+                </ul>
+            </li>
 
             <li class="mobile-dropdown">
                 <div class="mobile-dropdown-title">Venue <i class="fas fa-chevron-down"></i></div>
@@ -193,6 +222,15 @@
                 </ul>
             </li>
 
+            <li class="mobile-dropdown">
+                <div class="mobile-dropdown-title">Students <i class="fas fa-chevron-down"></i></div>
+                <ul class="mobile-dropdown-content">
+                    <li><a href="/assets/students/student_initiative.html">B.Tech, M.Tech &amp; PhD Student Initiative</a></li>
+                    <li><a href="/assets/students/startup_career_development.html">Startup &amp; Career Development Initiative</a></li>
+                    <li><a href="/assets/students/student_design_concert.html">Student Design Concert</a></li>
+                    <li><a href="/assets/students/wie.html">Women in Engineering</a></li>
+                </ul>
+            </li>
             <li><a href="/assets/contact.html">Contact</a></li>
         </ul>
         <div class="mobile-menu-footer">
@@ -291,7 +329,7 @@
         </button>
     </footer>
 
-    <script src="/assets/js/main.js?v=4"></script>
+    <script src="/assets/js/main.js?v=15"></script>
 </body>
 
 </html>
